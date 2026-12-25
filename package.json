@@ -30,7 +30,7 @@
     "logs:trigger": "bash scripts/logs.sh trigger"
   },
   "dependencies": {
-    "@ai-sdk/google": "3.0.155",
+    "@ai-sdk/google": "3.0.156",
     "@base-ui/react": "^1.10.0",
     "@clerk/backend": "^3.41.0",
     "@clerk/nextjs": "^7.15.3",
